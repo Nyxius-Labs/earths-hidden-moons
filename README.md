@@ -28,8 +28,7 @@ This pilot tests one question: can a linker restricted to Earth-like orbits reco
 
 2010 TK7 was not tested: it has only 2 nights in any 15-day window. Every link is pure, so no ITF tracklet was merged into a known object.
 
-![Recovered companions](fig_known_corotating.png)
-![Injection efficiency](fig_injection_efficiency.png)
+![Recovered companions](figure.png)
 
 ## Method
 
@@ -41,12 +40,6 @@ This pilot tests one question: can a linker restricted to Earth-like orbits reco
 
 Settings were tuned on one synthetic-only development window (MJD 57100) and frozen before any test window ran.
 
-## Limitations
-
-- 11 short windows, not the full 12-year search. No new objects were expected or found.
-- Synthetic coverage is approximate: an injected object is observed only inside the field of a real ITF tracklet from the same site and night.
-- Short arcs give rough orbits (2014 OL339, 2020 XL5).
-
 ## Next
 
 - Add a two-body pre-filter before the N-body fit (about 5 to 10 times faster).
@@ -56,10 +49,13 @@ Settings were tuned on one synthetic-only development window (MJD 57100) and fro
 ## Run
 
 ```
-./run.sh
+python3.12 -m venv .venv
+.venv/bin/pip install numpy scipy astropy jplephem rebound matplotlib requests
+.venv/bin/python data.py
+.venv/bin/python run.py
 ```
 
-Downloads the ITF, MPC observations, observatory codes and the DE440s ephemeris, then runs every window and writes `results_summary.json` and the figures. Finished windows in `results/` are skipped. Full run: about 95 minutes on an 11-core laptop.
+`data.py` downloads the inputs and picks each object's window. `run.py` runs every window (finished ones in `results/` are skipped), then writes `results_summary.json` and `figure.png`. About 95 minutes on an 11-core laptop. `moons.py` holds the pipeline.
 
 Data: [MPC ITF](https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz) (29 Nov 2026), [MPC observations API](https://data.minorplanetcenter.net/api/get-obs), [JPL DE440s](https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp), [JPL Horizons](https://ssd.jpl.nasa.gov/api/horizons.api) (reference states for checks only).
 
