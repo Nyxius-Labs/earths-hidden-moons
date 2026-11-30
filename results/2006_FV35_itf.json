@@ -1,0 +1,25 @@
+{
+ "summary": {
+  "t0": 61109.0,
+  "W": 15.0,
+  "n_itf_trk": 6837,
+  "n_inj_trk": 0,
+  "n_obs": 25840,
+  "n_clusters": 2948,
+  "oversize": 5992,
+  "n_fit_ok": 0,
+  "n_links": 0,
+  "n_links_itf_only": 0,
+  "n_links_mixed": 0,
+  "times": {
+   "build": 0.849323034286499,
+   "link": 27.446395874023438,
+   "fit": 53.72747015953064
+  }
+ },
+ "links": [],
+ "per_src": {},
+ "object": "2006 FV35",
+ "kind": "itf",
+ "wall_s": 82.06445026397705
+}

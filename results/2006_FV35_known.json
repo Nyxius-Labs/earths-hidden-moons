@@ -1,0 +1,69 @@
+{
+ "summary": {
+  "t0": 61109.0,
+  "W": 15.0,
+  "n_itf_trk": 6837,
+  "n_inj_trk": 6,
+  "n_obs": 25858,
+  "n_clusters": 2987,
+  "oversize": 5993,
+  "n_fit_ok": 11,
+  "n_links": 1,
+  "n_links_itf_only": 0,
+  "n_links_mixed": 0,
+  "times": {
+   "build": 1.2147619724273682,
+   "link": 28.232023000717163,
+   "fit": 54.39821100234985
+  }
+ },
+ "links": [
+  {
+   "srcs": {
+    "0": 6
+   },
+   "n_trk": 6,
+   "nights": 6,
+   "rms": 0.2182888204378462,
+   "a": 1.0012922880795379,
+   "e": 0.3786489676083855,
+   "inc": 16.305093792697424,
+   "fam": [
+    "geo",
+    "helio"
+   ],
+   "pure": true,
+   "tracklets": [
+    209,
+    651,
+    652,
+    928,
+    929,
+    930
+   ]
+  }
+ ],
+ "per_src": {
+  "0": {
+   "n_trk": 6,
+   "n_nights": 6,
+   "pure_cluster": true,
+   "in_cluster": true,
+   "recovered": true,
+   "link": {
+    "nights": 6,
+    "rms": 0.2182888204378462,
+    "a": 1.0012922880795379,
+    "e": 0.3786489676083855,
+    "fam": [
+     "geo",
+     "helio"
+    ],
+    "n_trk_linked": 6
+   }
+  }
+ },
+ "object": "2006 FV35",
+ "kind": "known",
+ "wall_s": 83.89059901237488
+}

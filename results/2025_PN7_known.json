@@ -1,0 +1,66 @@
+{
+ "summary": {
+  "t0": 60913.0,
+  "W": 15.0,
+  "n_itf_trk": 6254,
+  "n_inj_trk": 3,
+  "n_obs": 20555,
+  "n_clusters": 4919,
+  "oversize": 2665,
+  "n_fit_ok": 1,
+  "n_links": 1,
+  "n_links_itf_only": 0,
+  "n_links_mixed": 0,
+  "times": {
+   "build": 0.7165589332580566,
+   "link": 10.098320722579956,
+   "fit": 59.850744009017944
+  }
+ },
+ "links": [
+  {
+   "srcs": {
+    "0": 3
+   },
+   "n_trk": 3,
+   "nights": 3,
+   "rms": 0.0897088635428817,
+   "a": 1.0008549887086557,
+   "e": 0.10807606846865646,
+   "inc": 22.760072311612756,
+   "fam": [
+    "geo",
+    "helio"
+   ],
+   "pure": true,
+   "tracklets": [
+    2053,
+    5912,
+    5913
+   ]
+  }
+ ],
+ "per_src": {
+  "0": {
+   "n_trk": 3,
+   "n_nights": 3,
+   "in_cluster": true,
+   "pure_cluster": true,
+   "recovered": true,
+   "link": {
+    "nights": 3,
+    "rms": 0.0897088635428817,
+    "a": 1.0008549887086557,
+    "e": 0.10807606846865646,
+    "fam": [
+     "geo",
+     "helio"
+    ],
+    "n_trk_linked": 3
+   }
+  }
+ },
+ "object": "2025 PN7",
+ "kind": "known",
+ "wall_s": 70.75132393836975
+}

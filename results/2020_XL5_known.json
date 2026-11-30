@@ -1,0 +1,65 @@
+{
+ "summary": {
+  "t0": 59195.0,
+  "W": 15.0,
+  "n_itf_trk": 3969,
+  "n_inj_trk": 5,
+  "n_obs": 14437,
+  "n_clusters": 1812,
+  "oversize": 2026,
+  "n_fit_ok": 3,
+  "n_links": 1,
+  "n_links_itf_only": 0,
+  "n_links_mixed": 0,
+  "times": {
+   "build": 0.5144860744476318,
+   "link": 5.893683195114136,
+   "fit": 65.37580275535583
+  }
+ },
+ "links": [
+  {
+   "srcs": {
+    "0": 4
+   },
+   "n_trk": 4,
+   "nights": 3,
+   "rms": 0.40005687048514693,
+   "a": 1.0381492333015578,
+   "e": 0.3985780895365606,
+   "inc": 12.174623813517423,
+   "fam": [
+    "helio"
+   ],
+   "pure": true,
+   "tracklets": [
+    1223,
+    2276,
+    2280,
+    2286
+   ]
+  }
+ ],
+ "per_src": {
+  "0": {
+   "n_trk": 5,
+   "n_nights": 4,
+   "pure_cluster": true,
+   "in_cluster": true,
+   "recovered": true,
+   "link": {
+    "nights": 3,
+    "rms": 0.40005687048514693,
+    "a": 1.0381492333015578,
+    "e": 0.3985780895365606,
+    "fam": [
+     "helio"
+    ],
+    "n_trk_linked": 4
+   }
+  }
+ },
+ "object": "2020 XL5",
+ "kind": "known",
+ "wall_s": 71.80601501464844
+}

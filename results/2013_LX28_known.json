@@ -1,0 +1,65 @@
+{
+ "summary": {
+  "t0": 56455.0,
+  "W": 15.0,
+  "n_itf_trk": 723,
+  "n_inj_trk": 5,
+  "n_obs": 3549,
+  "n_clusters": 827,
+  "oversize": 398,
+  "n_fit_ok": 1,
+  "n_links": 1,
+  "n_links_itf_only": 0,
+  "n_links_mixed": 0,
+  "times": {
+   "build": 0.16327977180480957,
+   "link": 0.9004130363464355,
+   "fit": 7.049139976501465
+  }
+ },
+ "links": [
+  {
+   "srcs": {
+    "0": 4
+   },
+   "n_trk": 4,
+   "nights": 3,
+   "rms": 0.11452925614622551,
+   "a": 0.9996766320323338,
+   "e": 0.45270049542743784,
+   "inc": 58.35068044630836,
+   "fam": [
+    "geo"
+   ],
+   "pure": true,
+   "tracklets": [
+    1,
+    2,
+    7,
+    346
+   ]
+  }
+ ],
+ "per_src": {
+  "0": {
+   "n_trk": 5,
+   "n_nights": 3,
+   "pure_cluster": true,
+   "in_cluster": true,
+   "recovered": true,
+   "link": {
+    "nights": 3,
+    "rms": 0.11452925614622551,
+    "a": 0.9996766320323338,
+    "e": 0.45270049542743784,
+    "fam": [
+     "geo"
+    ],
+    "n_trk_linked": 4
+   }
+  }
+ },
+ "object": "2013 LX28",
+ "kind": "known",
+ "wall_s": 8.125265836715698
+}

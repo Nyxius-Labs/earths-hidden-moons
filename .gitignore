@@ -1,0 +1,6 @@
+.venv/
+data/
+logs/
+__pycache__/
+inspect_known.py
+.DS_Store

@@ -1,0 +1,76 @@
+{
+ "summary": {
+  "t0": 57505.0,
+  "W": 15.0,
+  "n_itf_trk": 17582,
+  "n_inj_trk": 13,
+  "n_obs": 75360,
+  "n_clusters": 4711,
+  "oversize": 4934,
+  "n_fit_ok": 53,
+  "n_links": 1,
+  "n_links_itf_only": 0,
+  "n_links_mixed": 0,
+  "times": {
+   "build": 3.081609010696411,
+   "link": 1097.1104571819305,
+   "fit": 107.6325569152832
+  }
+ },
+ "links": [
+  {
+   "srcs": {
+    "0": 13
+   },
+   "n_trk": 13,
+   "nights": 9,
+   "rms": 0.3433408615582065,
+   "a": 1.0009402302847772,
+   "e": 0.10421005175700093,
+   "inc": 27.423128949140143,
+   "fam": [
+    "geo",
+    "helio"
+   ],
+   "pure": true,
+   "tracklets": [
+    7,
+    55,
+    56,
+    57,
+    58,
+    59,
+    508,
+    510,
+    511,
+    2424,
+    2425,
+    3092,
+    3093
+   ]
+  }
+ ],
+ "per_src": {
+  "0": {
+   "n_trk": 13,
+   "n_nights": 9,
+   "pure_cluster": true,
+   "in_cluster": true,
+   "recovered": true,
+   "link": {
+    "nights": 9,
+    "rms": 0.3433408615582065,
+    "a": 1.0009402302847772,
+    "e": 0.10421005175700093,
+    "fam": [
+     "geo",
+     "helio"
+    ],
+    "n_trk_linked": 13
+   }
+  }
+ },
+ "object": "2016 HO3",
+ "kind": "known",
+ "wall_s": 1208.226721048355
+}

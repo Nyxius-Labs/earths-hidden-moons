@@ -1,0 +1,66 @@
+{
+ "summary": {
+  "t0": 56867.0,
+  "W": 15.0,
+  "n_itf_trk": 2821,
+  "n_inj_trk": 5,
+  "n_obs": 9926,
+  "n_clusters": 1263,
+  "oversize": 1152,
+  "n_fit_ok": 3,
+  "n_links": 1,
+  "n_links_itf_only": 0,
+  "n_links_mixed": 0,
+  "times": {
+   "build": 0.3723912239074707,
+   "link": 5.237656116485596,
+   "fit": 27.73124408721924
+  }
+ },
+ "links": [
+  {
+   "srcs": {
+    "0": 3
+   },
+   "n_trk": 3,
+   "nights": 3,
+   "rms": 0.9406064578810109,
+   "a": 0.9780553904544397,
+   "e": 0.24704612642910828,
+   "inc": 22.405903816698142,
+   "fam": [
+    "geo",
+    "helio"
+   ],
+   "pure": true,
+   "tracklets": [
+    229,
+    231,
+    2793
+   ]
+  }
+ ],
+ "per_src": {
+  "0": {
+   "n_trk": 5,
+   "n_nights": 4,
+   "pure_cluster": true,
+   "in_cluster": true,
+   "recovered": true,
+   "link": {
+    "nights": 3,
+    "rms": 0.9406064578810109,
+    "a": 0.9780553904544397,
+    "e": 0.24704612642910828,
+    "fam": [
+     "geo",
+     "helio"
+    ],
+    "n_trk_linked": 3
+   }
+  }
+ },
+ "object": "2014 OL339",
+ "kind": "known",
+ "wall_s": 33.35723376274109
+}

@@ -1,0 +1,25 @@
+{
+ "summary": {
+  "t0": 60031.0,
+  "W": 15.0,
+  "n_itf_trk": 986,
+  "n_inj_trk": 0,
+  "n_obs": 3625,
+  "n_clusters": 179,
+  "oversize": 697,
+  "n_fit_ok": 0,
+  "n_links": 0,
+  "n_links_itf_only": 0,
+  "n_links_mixed": 0,
+  "times": {
+   "build": 0.13362717628479004,
+   "link": 1.0072872638702393,
+   "fit": 1.3604087829589844
+  }
+ },
+ "links": [],
+ "per_src": {},
+ "object": "2023 FW13",
+ "kind": "itf",
+ "wall_s": 2.505627155303955
+}

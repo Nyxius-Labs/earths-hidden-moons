@@ -1,0 +1,67 @@
+{
+ "summary": {
+  "t0": 60031.0,
+  "W": 15.0,
+  "n_itf_trk": 986,
+  "n_inj_trk": 4,
+  "n_obs": 3639,
+  "n_clusters": 202,
+  "oversize": 697,
+  "n_fit_ok": 1,
+  "n_links": 1,
+  "n_links_itf_only": 0,
+  "n_links_mixed": 0,
+  "times": {
+   "build": 0.16562604904174805,
+   "link": 1.0160858631134033,
+   "fit": 1.4358060359954834
+  }
+ },
+ "links": [
+  {
+   "srcs": {
+    "0": 4
+   },
+   "n_trk": 4,
+   "nights": 3,
+   "rms": 0.22610701698915237,
+   "a": 0.9998669089827997,
+   "e": 0.17719526061351398,
+   "inc": 24.495885770129828,
+   "fam": [
+    "geo",
+    "helio"
+   ],
+   "pure": true,
+   "tracklets": [
+    5,
+    603,
+    796,
+    801
+   ]
+  }
+ ],
+ "per_src": {
+  "0": {
+   "n_trk": 4,
+   "n_nights": 3,
+   "pure_cluster": true,
+   "in_cluster": true,
+   "recovered": true,
+   "link": {
+    "nights": 3,
+    "rms": 0.22610701698915237,
+    "a": 0.9998669089827997,
+    "e": 0.17719526061351398,
+    "fam": [
+     "geo",
+     "helio"
+    ],
+    "n_trk_linked": 4
+   }
+  }
+ },
+ "object": "2023 FW13",
+ "kind": "known",
+ "wall_s": 2.6227781772613525
+}
